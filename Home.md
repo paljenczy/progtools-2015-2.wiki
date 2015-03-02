@@ -34,24 +34,9 @@ By the end of this course, students will be able to:
 
 ## Course Schedule
 
-1. **2 March** - Motivation: why code? Stata I.: getting help, variables (macros), statements (loops, conditionals)
-2. **3 March** - Stata II. Replication guidelines.
-3. **4 March** - Python I.
-introduction to Python: history, language features, fields of application
-import statements
-data structures: lists, tuples, dictionaries, sets
-looping: for and while loops
-conditional execution: if-else statements
-proper indentation and style
-4. **5 March** - Python II.
-User-defined functions (named and anonymous), keyword arguments
-list comprehensions
-File input-output
-Handling errors (basic try-catch), debugging
-Getting help: docstrings, documentations
-usage of libraries
-elements of the standard library
-regular expressions in Python
-further examples: pandas, requests, facebook and twitter modules
-5. **6 March** - Python III.
+1. Why code? Stata I.: getting help, variables (macros), statements (loops, conditionals)
+2. Stata II. Replication guidelines.
+3. Python I.: introduction, import statements, data structures (lists, tuples, dictionaries, sets), looping, conditional execution: if-else statements, proper indentation and style
+4. Python II.: User-defined functions (named and anonymous), keyword arguments, list comprehensions, File input-output, Handling errors (basic try-catch), debugging, Getting help: docstrings, documentations, usage of libraries, elements of the standard library
+5. Python III.
 
