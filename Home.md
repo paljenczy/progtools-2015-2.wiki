@@ -32,7 +32,8 @@ By the end of this course, students will be able to:
 
 Deadline: 23 January 2015 7:00 PM
 Late submissions are penalized by subtracting 20% from the total points each hour after the deadline. That is, handing in a project that scores 86% at 7:30 PM will result in a final score of 66%. Handing in the same project at 8:30 PM will mean a score of 46%.
-Course Schedule
+
+## Course Schedule
 
 12 January	Motivation: why code? (through personal examples)
 be productive
