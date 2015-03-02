@@ -4,7 +4,7 @@
 - Economics Department, Central European University, Winter 2015
 - Course level: MA, first year
 - 1 Credits (2 ECTS Credits)
-- 2-6 March, 2015, daily 15:30-17:30, Green Lab
+- 2-6 March, 2015, 15:30-17:30, daily, in Green Lab
 
 ## Course Description
 
