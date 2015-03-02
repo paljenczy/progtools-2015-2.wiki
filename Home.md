@@ -10,10 +10,10 @@
 
 The course is aimed at students having minimal or no programming experience to teach them basic programming principles and tools applicable to data analysis.
 
-Course Prerequisites
+## Course Prerequisites
 
-Basic knowledge of Stata (data handling, descriptive statistics and graphs, simple regressions) at the level of these videos
-No fear of computers
+- Basic knowledge of Stata (data handling, descriptive statistics and graphs, simple regressions) at the level of [these videos](https://www.youtube.com/playlist?list=PLA-86XBhdTQBdiqtul057Q88Dm7Fqbxnb)
+- No fear of computers
 
 Learning Outcomes
 
