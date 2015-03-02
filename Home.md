@@ -15,20 +15,20 @@ The course is aimed at students having minimal or no programming experience to t
 - Basic knowledge of Stata (data handling, descriptive statistics and graphs, simple regressions) at the level of [these videos](https://www.youtube.com/playlist?list=PLA-86XBhdTQBdiqtul057Q88Dm7Fqbxnb)
 - No fear of computers
 
-Learning Outcomes
+## Learning Outcomes
 
 By the end of this course, students will be able to:
 
-use programming features of Stata for data analysis
-use Python with a focus on data extraction and retrieval from the web
-organize their work in a transparent and replicable way
-realize the importance of reading documentations and other sources of getting help so that they can learn new tools by themselves
+- use programming features of Stata for data analysis
+- use Python with a focus on data extraction and retrieval from the web
+- organize their work in a transparent and replicable way
+- realize the importance of reading documentations and other sources of getting help so that they can learn new tools by themselves
 
-Course Requirements
+## Course Requirements
 
-Mini-quizzes (0% of the final grade):  For self-assessment and recalling important concepts from previous classes, mini-quizzes will be offered at the beginning of classes.
+- **Mini-quizzes** (0% of the final grade):  For self-assessment and recalling important concepts from previous classes, mini-quizzes will be offered at the beginning of classes.
 
-Final project (100% of the final grade).  The final project will consist of data collection and data analysis using the tools and principles learned during the class. Details of the project will be discussed in class.
+- **Final project** (100% of the final grade).  The final project will consist of data collection and data analysis using the tools and principles learned during the class. Details of the project will be discussed in class.
 
 Deadline: 23 January 2015 7:00 PM
 Late submissions are penalized by subtracting 20% from the total points each hour after the deadline. That is, handing in a project that scores 86% at 7:30 PM will result in a final score of 66%. Handing in the same project at 8:30 PM will mean a score of 46%.
