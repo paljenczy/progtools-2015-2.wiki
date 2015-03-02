@@ -24,10 +24,15 @@ See the motivational slides [here](https://www.slideshare.net/secret/8zz0Xe2EpoA
     * may have value labels (saves memory relative to strings, and make the handling of categorical variables easier)
     * missing values are stored as `.` which is understood by the largest possible value
     * lots of commands (like `summarize`)  and functions (like `sqrt()`) may be called onto them
+    * dates are also stored as numerical values, displaying the days or milliseconds passed after the reference date (1960jan1 00:00:00).
 
 * String variables
     * missing values are stored as `""`
     * lots of functions (like `word()`) may be called onto them
+    * there are functions which make possible to create date variables from dates stored as strings (such as `date()` and `clock()`
+
+Illustration of the material among with other useful commands can be seen [here](https://github.com/paljenczy/progtools-2015-2/blob/master/code/intro_data_variables.do).
 
 ## Practice Examples
+
 We recommend to look at [these tasks](https://github.com/paljenczy/progtools-2015-2/blob/master/practice-examples/practice1.do) and try to solve them to make your final project easier.
