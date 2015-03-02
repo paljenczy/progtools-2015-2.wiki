@@ -29,7 +29,7 @@ See the motivational slides [here](https://www.slideshare.net/secret/8zz0Xe2EpoA
 * String variables
     * missing values are stored as `""`
     * lots of functions (like `word()`) may be called onto them
-    * there are functions which make possible to create date variables from dates stored as strings (such as `date()` and `clock()`
+    * there are functions which make possible to create date variables from dates stored as strings (such as `date()` and `clock()`)
 
 Illustration of the material among with other useful commands can be seen [here](https://github.com/paljenczy/progtools-2015-2/blob/master/code/intro_data_variables.do).
 
