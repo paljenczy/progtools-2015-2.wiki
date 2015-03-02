@@ -1,7 +1,7 @@
 
 ## Why code?
 
-Download the motivational slides [here]() <iframe src="//www.slideshare.net/slideshow/embed_code/45327739" width="476" height="400" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>.
+See the motivational slides [here](https://www.slideshare.net/secret/8zz0Xe2EpoAvGB).
 
 ## Stata I.
 
