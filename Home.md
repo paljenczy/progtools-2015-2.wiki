@@ -36,7 +36,8 @@ By the end of this course, students will be able to:
 
 1. [Why code? Stata I.: getting help, variables (macros), statements (loops, conditionals)](https://github.com/paljenczy/progtools-2015-2/wiki/Class1)
 2. Stata II. Replication guidelines.
-3. Python I.: introduction, import statements, data structures (lists, tuples, dictionaries, sets), looping, conditional execution: if-else statements, proper indentation and style
-4. Python II.: User-defined functions (named and anonymous), keyword arguments, list comprehensions, File input-output, Handling errors (basic try-catch), debugging, Getting help: docstrings, documentations, usage of libraries, elements of the standard library
-5. Python III.
+3. Python I.: introduction, import statements, data structures, 
+looping, conditional execution: if-else statements, proper indentation and style
+4. Python II.: User-defined functions, list comprehensions, file input-output, debugging, usage of libraries, elements of the standard library
+5. Python III. Specific libraries: Beautiful Soup, regular expressions
 
