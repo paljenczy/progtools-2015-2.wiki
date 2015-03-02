@@ -1,13 +1,11 @@
 # Programming Tools
 
-János Károly Divényi, Jenő Pál
-Economics Department
-Central European University
-Winter 2015
-Course level: MA, first year
-1 Credits (2 ECTS Credits)
+- Instructors: János Károly Divényi, Jenő Pál
+- Economics Department, Central European University, Winter 2015
+- Course level: MA, first year
+- 1 Credits (2 ECTS Credits)
 
-Course Description
+## Course Description
 
 The course is aimed at students having minimal or no programming experience to teach them basic programming principles and tools applicable to data analysis.
 
