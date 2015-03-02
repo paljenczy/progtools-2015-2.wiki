@@ -1,3 +1,3 @@
-# Welcome to the wiki page of Programming Tools!
+# Programming Tools
 
 ## Class 1
