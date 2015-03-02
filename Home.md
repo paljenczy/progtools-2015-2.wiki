@@ -34,30 +34,16 @@ By the end of this course, students will be able to:
 
 ## Course Schedule
 
-2 March	Motivation: why code? (through personal examples)
-be productive
-be comprehensible to others: defend your results
-be able to keep track of complicated projects
-Stata I.
-getting help: documentation, Stata-list
-variables (macros)
-statements (loops, conditionals)
-automatic table generation from Stata to Word/Latex
-
-13 January	Stata II.
-functions (.ado files)
-simulation
-regular expressions
-
-14 January	Python I.
+1. **2 March** - Motivation: why code? Stata I.: getting help, variables (macros), statements (loops, conditionals)
+2. **3 March** - Stata II. Replication guidelines.
+3. **4 March** - Python I.
 introduction to Python: history, language features, fields of application
 import statements
 data structures: lists, tuples, dictionaries, sets
 looping: for and while loops
 conditional execution: if-else statements
 proper indentation and style
-
-15 January	Python II.
+4. **5 March** - Python II.
 User-defined functions (named and anonymous), keyword arguments
 list comprehensions
 File input-output
@@ -67,11 +53,5 @@ usage of libraries
 elements of the standard library
 regular expressions in Python
 further examples: pandas, requests, facebook and twitter modules
+5. **6 March** - Python III.
 
-16 January	Replication guidelines. How a data analysis project should be performed?
-directory organization
-the usage of relative paths
-documentation
-automation
-helping others to replicate your project
-## Class 1
