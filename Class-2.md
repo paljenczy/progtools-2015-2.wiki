@@ -27,7 +27,8 @@
     * lots of options, more about this command [here](http://repec.org/bocode/e/estout/esttab.html)
 * use relative paths instead of absolute paths
     * e.g. `cd ../../data`: goes up two levels from current directory, and goes into the data folder which is found there
-    * makes it easier to share projects: you only need to have the same directory structure within the project folder, it does not matter where you store the project folder (whether it is at `c://Users/...` or `/home/divenyijanos/...`) -- always use `/` to separate folders as it is understood by all operating systems whereas the `\` which is the default at Windows throws an error in Unix-based machines (like Mac and Linux).
+    * makes it easier to share projects: you only need to have the same directory structure within the project folder, it does not matter where you store the project folder (whether it is at `c://Users/...` or `/home/divenyijanos/...`) 
+    * always use `/` to separate folders as it is understood by all operating systems whereas the `\` which is the default at Windows throws an error in Unix-based machines (like Mac and Linux).
 
 
 ## Practice Examples
