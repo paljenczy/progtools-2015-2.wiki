@@ -7,7 +7,7 @@
 
 #### Data variables
 
-* see previous [class](https://github.com/paljenczy/progtools-2015-2/wiki/Class-1)
+* see [previous class](https://github.com/paljenczy/progtools-2015-2/wiki/Class-1)
 
 #### Local variables
 
