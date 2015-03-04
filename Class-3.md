@@ -47,6 +47,10 @@ For lists and tuples
   * `elif` and `else` are optional
   * if the condition after `if` is false, jump to next elif. If that is also false, jump to next elif, etc. If all of the conditions are false, execute the `else` part
     
+### Homework
 
+1. Install [Anaconda](http://continuum.io/downloads) on your home computer.
+2. Go through the relevant parts of [Lecture 1](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/code/Lecture_1.ipynb).
+2. Try to solve [Homework 1](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_1.ipynb).
 
 
