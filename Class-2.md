@@ -14,7 +14,7 @@
 * Different from data variables: data variables have a value (string or numeric) for each observation in the dataset, whereas local variables have just one values which can by anything
 * You can define local variable by `local myvar anything`
 * You can refer to your local later by ``myvar'`
-* When Stata sees a local variables, it substitutes it values into it so ``myvar'` becomes `anything`
+* When Stata sees a local variables, it substitutes its value into it so ``myvar'` becomes `anything`
 * Useful in lots of settings, see example do file [here](https://github.com/paljenczy/progtools-2015-2/blob/master/code/intro_local_variables.do)
 
 ### Loops
