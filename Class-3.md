@@ -45,7 +45,7 @@ For lists and tuples
         execute block of code that is indented 4 spaces
 ```
   * `elif` and `else` are optional
-  * if the condition after `if` is false, jump to next elif. If that is also false, jump to next elif, etc. If all of the conditions are false, execute the `else` part
+  * if the condition after `if` is false, jump to next `elif`. If that is also false, jump to next `elif`, etc. If all of the conditions are false, execute the `else` part
     
 ### Homework
 
