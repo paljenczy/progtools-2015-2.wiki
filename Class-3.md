@@ -34,9 +34,11 @@
 * if-elif-else
 
 ```
-    if condition is true:
-        [4s]execute block of code
+    if condition1 is true:
+        execute block of code that is indented 4 spaces
 ```
+  * `elif` and `else` are optional
+  * if the condition after `if` is false, jump to next elif. If that is also false, jump to next elif, etc. If all of the conditions are false, execute the `else` part
     
 
 
