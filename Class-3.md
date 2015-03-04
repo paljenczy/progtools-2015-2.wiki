@@ -1,6 +1,7 @@
 ## How to code?
 
-[Additional advices by Gentzkow and Shapiro](http://faculty.chicagobooth.edu/matthew.gentzkow/research/CodeAndData.pdf)
+* [Some advice by us](https://www.slideshare.net/secret/j6byOCZ4WcuNEx)
+* [Additional advice by Gentzkow and Shapiro](http://faculty.chicagobooth.edu/matthew.gentzkow/research/CodeAndData.pdf) - we highly recommend to read this piece
 
 ## IPython Notebook: Lecture 1
 
