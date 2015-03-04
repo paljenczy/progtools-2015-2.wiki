@@ -27,6 +27,13 @@
   * not ordered, lookup table: `d[key]` gives the value corresponding to `key`
   * methods: `.get(key, default_value)`, `.has_key`, `.keys()`, `.values()`, `.items()`
 
+#### Indexation
+
+For lists and tuples
+* zero-based: first element of list `a` is `a[0]`
+* slicing: get the first `n` element: `a[:n]`, last `n` element: `a[-n:]`
+* get list from `n`th to `m-1`th element: `a[n:m]`
+
 ### Conditional execution
 
 * anything that evaluates to a Boolean: `True` or `False`
