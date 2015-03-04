@@ -5,6 +5,10 @@
 * The most obvious building block for coding is the variable
 * Stata has two types of it: data variables (take values for each observation for the data loaded in the memory) and local variables
 
+#### Data variables
+
+* see previous [class](https://github.com/paljenczy/progtools-2015-2/wiki/Class-1)
+
 #### Local variables
 
 * Different from data variables: data variables have a value (string or numeric) for each observation in the dataset, whereas local variables have just one values which can by anything
