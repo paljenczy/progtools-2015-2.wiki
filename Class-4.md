@@ -1,5 +1,7 @@
 ## Python II.
 
+Class material can be found in [Lecture 1](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/code/Lecture_1.ipynb) and [Lecture 2](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/code/Lecture_2.ipynb).
+
 ### Loops
 
 * `for` loop: walk through something (typically: `list`) and do something at each step
@@ -58,3 +60,8 @@ def name_of_function(argument1, argument2, ...):
   * when a file is open, you can iterate on it line-by-line
 * relative paths work in Python
 
+### Homework
+
+You find the solutions to Homework 1 [here](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_1_solutions.ipynb).
+
+You find the next set of exercises, Homework 2 [here](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_2.ipynb). Don't worry that it's long! I try to give detailed instructions to lead you.
