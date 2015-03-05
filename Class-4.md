@@ -1,0 +1,60 @@
+## Python II.
+
+### Loops
+
+* `for` loop: walk through something (typically: `list`) and do something at each step
+* `while` loop: repeat something as long as a condition is `True`
+* `break`: if a `break` statement is reached, the loop terminates
+* `continue`: ignore the rest of the indented loop-block and continue with the next iteration
+
+### String methods
+
+* strings behave like lists of characters: for example, you can iterate on them
+* concatenate with `+`, check substring with `in`
+* `split`: if `s` is a string, `s.split()` splits it to a list of strings on spaces
+  * you can use other character(s) to split on (e.g., `s.split("_")`)
+* `join`: take a list of strings `l_strings`, take a string `s` and concatenate the strings in the list using `s`
+  * example: `a = "--".join(["A", "B", "C"])`, then `a` has the value `"A--B--C"`
+
+### Import statements
+
+* import libraries with the `import library_name` syntax
+* use functions with the `library_name.function_name` syntax
+  * example:
+
+  ```
+  import random
+  a = random.randint(0, 100)
+  ```
+* abbreviate with `as`: example: `import numpy as np`
+  * use functions like `np.mean`
+* import specific functions only: `from numpy import mean, sqrt`
+
+### Functions
+
+* user-defined functions schema:
+
+```
+def name_of_function(argument1, argument2, ...):
+    """
+    docstring
+    """
+    code block
+    return something
+```
+* flexible
+  * may have zero, one or multiple inputs
+  * may or may not have a return value
+    * execution stops when first `return` statement is reached
+  * indentation! after the first line, ending in `:`
+* variables in the function only exist within the function
+  * whatever value you want to get out of the function, you have to return
+* return multiple values: using `tuples`
+
+### File input/output
+
+* in IPython, check current directory with `pwd`, change directory with `cd`
+* write a file with `open(filename, "w")`, read with `open(filename, "r")`
+  * when a file is open, you can iterate on it line-by-line
+* relative paths work in Python
+
