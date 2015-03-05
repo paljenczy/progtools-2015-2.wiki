@@ -9,6 +9,12 @@ Class material can be found in [Lecture 1](http://nbviewer.ipython.org/github/pa
 * `break`: if a `break` statement is reached, the loop terminates
 * `continue`: ignore the rest of the indented loop-block and continue with the next iteration
 
+### List comprehensions
+
+* a compact way to generate new lists and dictionaries from existing ones
+* `[do_something_with(x) for x in existing_list if (x satisfies some condition)]`
+  * similarly, dictionaries can be created `{here come the generating statements}`
+
 ### String methods
 
 * strings behave like lists of characters: for example, you can iterate on them
