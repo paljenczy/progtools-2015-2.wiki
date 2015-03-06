@@ -34,10 +34,10 @@ By the end of this course, students will be able to:
 
 ## Course Schedule
 
-1. [Why code? Stata I](https://github.com/paljenczy/progtools-2015-2/wiki/Class-1).: data variables (types, characteristics)
-2. [Stata II](https://github.com/paljenczy/progtools-2015-2/wiki/Class-2).: local variables and loops
+1. [Why code? Stata I](https://github.com/paljenczy/progtools-2015-2/wiki/Class-1): data variables (types, characteristics)
+2. [Stata II](https://github.com/paljenczy/progtools-2015-2/wiki/Class-2): local variables and loops
 3. [Replication guidelines. Python I.](https://github.com/paljenczy/progtools-2015-2/wiki/Class-3): introduction, data structures, data containers, 
 conditional execution: if-else statements, proper indentation
-4. [Python II](https://github.com/paljenczy/progtools-2015-2/wiki/Class-4).: For and while loops, list comprehensions, string methods, import statements, user-defined functions, file input-output
-5. Python III. Specific libraries: Beautiful Soup, regular expressions
+4. [Python II](https://github.com/paljenczy/progtools-2015-2/wiki/Class-4): For and while loops, list comprehensions, string methods, import statements, user-defined functions, file input-output
+5. [Python III]() Specific libraries: Beautiful Soup, regular expressions
 
