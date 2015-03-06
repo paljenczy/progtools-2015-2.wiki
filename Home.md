@@ -39,5 +39,5 @@ By the end of this course, students will be able to:
 3. [Replication guidelines. Python I.](https://github.com/paljenczy/progtools-2015-2/wiki/Class-3): introduction, data structures, data containers, 
 conditional execution: if-else statements, proper indentation
 4. [Python II](https://github.com/paljenczy/progtools-2015-2/wiki/Class-4): For and while loops, list comprehensions, string methods, import statements, user-defined functions, file input-output
-5. [Python III]() Specific libraries: Beautiful Soup, regular expressions
+5. [Python III](): Specific libraries: Beautiful Soup, regular expressions
 
