@@ -2,7 +2,8 @@
 
 * `with open(filename, "w" or "r") as f:` spares us having to close the opened file (both for reading and writing)
 * the `csv` module makes it easy to read/write `.csv` files
-* read a `.csv` file as rows being dictionaries with
+* read a `.csv` file as rows being dictionaries with `csv.DictReader(filename, delimiter=",")`
+* write a list of dictionaries with `csv.DictWriter(filename, delimiter=",", fieldnames=[field1, field2, ...])` where `fieldnames` equals a list of strings that are the keys of the dictionaries to be written
 
 ### Regular expressions
 
@@ -11,6 +12,8 @@ Good source of learning: [Dive into Python](http://www.diveintopython.net/), Cha
 
 Basic usage:
 ```
+import re
+
 pattern = re.compile("^\d{2,3}-\d{3}-\d{3}$")
 match = pattern.search(text)
 ```
@@ -22,3 +25,12 @@ match = pattern.search(text)
 * `(a|b)`: `a` or `b`
 * `(x)` means a group: if there is a match, the object returned by `search` has a `.groups()` function with which you can get the groups from the matched pattern.
   * example: `"800-123-345"` matches the pattern `"^(\d{3})-(\d{3})-\d{3}"` and if we call the `.groups()` method on the object returned by `.search`, we get a tuple `('800', '123')` as a result, as we used two groupings `()` in the pattern
+
+### Requests
+
+* download a webpage as an HTML text with `requests.get(link).content`
+
+### Beautiful Soup
+
+
+* having an HTML text, 
