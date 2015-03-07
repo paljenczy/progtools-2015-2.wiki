@@ -1,3 +1,18 @@
 ### Regular expressions
 
-Good source of learning: [Dive into Python](http://www.diveintopython.net/)
+Regular expressions are used to detect patterns in texts.
+Good source of learning: [Dive into Python](http://www.diveintopython.net/), Chapter 7.
+
+Basic usage:
+```
+pattern = re.compile("^\d{2,3}-\d{3}-\d{3}$")
+match = pattern.search(text)
+```
+
+* `^`: beginning of text, `$`: end of text
+* `\d`: match numeric character, `\w`: numeric or alphabetic, `[A-z]`: only alphabetic
+* `+`: one or more occurence, `*`: zero or more occurence
+* `{n}`: exactly `n` occurence, `{m,n}`: no less than `m`, no more than `n` occurence
+* `(a|b)`: `a` or `b`
+* `(x)` means a group: if there is a match, the object returned by `search` has a `.groups()` function with which you can get the groups from the matched pattern.
+  * example: `"800-123-345"` matches the pattern `"^(\d{3})-(\d{3})-\d{3}"` and if we call the `.groups()` method on the object returned by `.search`, we get a tuple `('800', '123')` as a result, as we used two groupings `()` in the pattern
