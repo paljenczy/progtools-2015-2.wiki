@@ -28,9 +28,12 @@ match = pattern.search(text)
 
 ### Requests
 
+* `import requests`
 * download a webpage as an HTML text with `requests.get(link).content`
 
 ### Beautiful Soup
-
-
-* having an HTML text, 
+* `from bs4 import BeautifulSoup`
+* having an HTML text `html_text`, `soup = BeautifulSoup(html_text)` creates a variable `soup` that contains the HTML as a searchable object
+* use `soup.find_all(tag_name, attribute=re.compile(pattern_string))` to find all HTML tags that have the name `tag_name` and have an attribute `attribute` matching the regular expression
+  * result is an object that you can iterate on (like a list, iterate with a `for` loop for example)
+  * for each element, use the `.get_text()` method to get the text contained in the HTML tag
