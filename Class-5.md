@@ -37,3 +37,10 @@ match = pattern.search(text)
 * use `soup.find_all(tag_name, attribute=re.compile(pattern_string))` to find all HTML tags that have the name `tag_name` and have an attribute `attribute` matching the regular expression
   * result is an object that you can iterate on (like a list, iterate with a `for` loop for example)
   * for each element, use the `.get_text()` method to get the text contained in the HTML tag
+* to infer what to look for, use your browser: Right click -> Inspect element
+  * the element gets highlighted in a viewer that shows the HTML file
+  * this way you see what kind of tag it is enclosed in and what attributes the tag has
+  * example: `<span class="listing-price blocker">$2,950,000</span>`
+    * tag type: `span`, attribute: `class` with value `"listing-price blocker"`
+    * search for this type with BeautifulSoup: `soup.find_all("span", class_=re.compile("listing-price blocker")`
+      * `class` is a reserved word in Python so that's why we have to use the underscore (`class_`) when searching for it in 
