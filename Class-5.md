@@ -1,3 +1,9 @@
+### File input-output
+
+* `with open(filename, "w" or "r") as f:` spares us having to close the opened file (both for reading and writing)
+* the `csv` module makes it easy to read/write `.csv` files
+* read a `.csv` file as rows being dictionaries with
+
 ### Regular expressions
 
 Regular expressions are used to detect patterns in texts.
