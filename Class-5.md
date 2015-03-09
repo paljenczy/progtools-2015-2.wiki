@@ -51,4 +51,4 @@ match = pattern.search(text)
 
 ### Homework
 
-The solutions to Homework 2 can be found [here](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_2_solution.ipynb)
+The solutions to Homework 2 can be found [here](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_2_solution.ipynb).
