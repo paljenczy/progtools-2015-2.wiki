@@ -1,3 +1,7 @@
+### Topics covered in Notebook format
+
+[Lecture 2](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/code/Lecture_2.ipynb) contains file IO, [Modules for data retrieval](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/code/Modules_for_data_retrieval.ipynb) covers the other topics discussed in class 5.
+
 ### File input-output
 
 * `with open(filename, "w" or "r") as f:` spares us having to close the opened file (both for reading and writing)
@@ -44,3 +48,7 @@ match = pattern.search(text)
     * tag type: `span`, attribute: `class` with value `"listing-price blocker"`
     * search for this type with BeautifulSoup: `soup.find_all("span", class_=re.compile("listing-price blocker")`
       * `class` is a reserved word in Python so that's why we have to use the underscore (`class_`) when searching for it in 
+
+### Homework
+
+The solutions to Homework 2 can be found [here](http://nbviewer.ipython.org/github/paljenczy/progtools-2015-2/blob/master/practice-examples/Homework_2_solution.ipynb)
