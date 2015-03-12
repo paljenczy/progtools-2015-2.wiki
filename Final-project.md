@@ -297,6 +297,8 @@ are going to use the shots of players as random events. Your data is much
 richer; feel free to ask and answer other, more interesting questions as well in
 case you are interested.
 
+![](http://i.kinja-img.com/gawker-media/image/upload/s--37Ek9zkY--/jvpujot0escuwfbv2uon.jpg)
+
 
 Input data
 ----------
