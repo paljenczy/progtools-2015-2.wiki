@@ -27,17 +27,18 @@ expectations. Read the description of the functions at the end to make sense
 of why we need functions that are coming first: we are creating our own functions
 and use them in each other.
 
-## Functions to be written
+[Here](https://github.com/paljenczy/progtools-2015-2/blob/master/project/code/download_data.py)
+is a file that serves as a skeleton for your work: some parts of some functions are already written, you have to fill in the gaps.
 
-Some parts of some functions are already written for you to show the logic.
-
-NOTE: if you try to run the supplied file as it is, you will run into errors.
+__NOTE__: if you try to run the supplied file as it is, you will run into errors.
 Whichever function or part of function
 is not yet written, COMMENT IT OUT (Spyder: highlight,
 right click -> Comment/uncomment). Progress one step at a time, always
 trying out functionality you are trying to implement. Always test with small
 examples that your function does what you want it to do (give sample inputs
 for which you know what the result should be).
+
+## Functions to be written
 
 ### `soup_link`
 
