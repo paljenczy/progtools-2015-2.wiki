@@ -231,12 +231,15 @@ coming from `is_shot_type`.
       * if it is a layup, the distance is 1
       * if "tip shot" is contained in the text, distance is 1
       * if "three point" is contained in the text, distance is 23
-* finally, after having iterated on all 4 pieces, let's create an `own_score`
+
+Finally, after having iterated on all 4 pieces, let's create an `own_score`
 and and `opponent_score` field of `info_dict`.
-  * if the event described in `row` happens to `home`, `own_score` should
+
+* if the event described in `row` happens to `home`, `own_score` should
 have a value same as `home_score` and `opponent_score` as `away_score`.
 Vica versa if the event happens to `away`.
-* return `info_dict`
+
+Return `info_dict`.
 
 ### `filter_game_info`
 
