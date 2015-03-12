@@ -18,6 +18,9 @@ An example of a gamelog is [here](http://espn.go.com/nba/playbyplay?gameId=40048
 We are going to write functions that take the individual events and get
 information out of them so that in the end we have a structured database.
 
+![Boston Celtics](http://i.cdn.turner.com/nba/nba/teamsites/images/legacy/celtics/CelticsLogo_History.gif)
+![Portland TrailBlazers](http://i.cdn.turner.com/nba/nba/.element/img/1.0/teamsites/logos/teamlogos_500x500/por.png)
+
 ## Roadmap
 
 You have to organize our code into functions. Individual functions do one
